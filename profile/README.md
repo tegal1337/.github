@@ -1,61 +1,28 @@
-<!-- ## Hi there 👋 -->
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
-
-###
-
-
-###
-
-<img align="right" height="150" src="https://raw.githubusercontent.com/LoliC0d3/LogoTegal1337/master/LOGO_COLOR1%401024.png"  />
-
-###
-<!--
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" width="42" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" width="42" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" width="42" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" width="42" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" width="42" alt="csharp logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" width="42" alt="php logo"  />
+<div align="center">
+ 
+<img src="https://raw.githubusercontent.com/LoliC0d3/LogoTegal1337/refs/heads/master/LOGO_COLOR1%40256.png" width="110" alt="Tegalsec" />
+ 
+### TEGALSEC
+ 
+**Tegal Security: a non-profit, community-driven cybersecurity collective from Tegal, Central Java.**
+ 
+We break things to learn, build tools to share, and teach so others can do the same.
+ 
+<a href="https://tegalsec.org"><img src="https://img.shields.io/badge/Website-tegalsec.org-0BA5A5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://blog.tegalsec.org"><img src="https://img.shields.io/badge/Blog-blog.tegalsec.org-1E293B?style=for-the-badge&logo=hugo&logoColor=white" alt="Blog" /></a>
+<a href="https://discord.gg/cyKWK59aUC"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://www.instagram.com/tegalsec"><img src="https://img.shields.io/badge/Instagram-@tegalsec-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/company/tegalsec-org"><img src="https://img.shields.io/badge/LinkedIn-Tegalsec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+ 
 </div>
--->
-###
+ 
+<br>
+ 
+Tegalsec began as an IT tutorial website and grew into a community of people who work on computer security across the board: research, tooling, write-ups, and teaching. Everything we build here is open source.
+ 
+Alongside the code, we run seminars and sharing sessions and publish our research on the blog. Membership is open to anyone who wants to learn and contribute.
 
-<div align="left">
-  <a href="https://www.instagram.com/tegalsec" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/company/tegalsec-org" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://discord.gg/cyKWK59aUC" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-</div>
- <p class="copy">
-Tegal security or also known as Tegalsec is a non-profit community that focuses on computer security as a forum for cybersecurity activists in the city of Tegal. Starting from an IT tutorial website, Tegalsec itself eventually became an active community committed to providing education.
-      <p class="copy">
-      <b>Commitment in providing education</b></br>
-      We are very happy to hold various activities such as seminars, sharing sessions to educate the public about IT crimes or IT-related issues that were going viral at the time.<br>
-As our commitment in providing education, we are very open to anyone who wants to join us
-      </p>
-
-
-<br clear="both">
-
-<!-- <img href="https://github.com/tegal1337/.github/blob/main/workflows/snake.yml" alt="Snake animation" /> -->
-
-###
-
+**Contact:** [contact@tegalsec.org](mailto:contact@tegalsec.org)
+ 
+<sub>Tools published here are intended for education and authorized testing only.</sub>
+ 
